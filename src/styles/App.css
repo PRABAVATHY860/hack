@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center;
+  background-size: cover;
+  color: white;
+}
+
+/* overlay */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 10, 30, 0.7);
+  z-index: -1;
+}
+
+.app {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* controls */
+.controls {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.control-box {
+  background: rgba(0,0,0,0.4);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* grid FIX */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* cards */
+.card {
+  background: rgba(0, 30, 60, 0.7);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* map */
+.map-container svg {
+  width: 100%;
+  height: 400px;
+}
+
+/* chart */
+.chart-card {
+  margin-top: 30px;
+}
+
+/* risk */
+.risk-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.low { background: green; }
+.medium { background: orange; }
+.high { background: red; }
+
+/* alert */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: red;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* bubbles */
+.bubble {
+  position: fixed;
+  bottom: -50px;
+  width: 10px;
+  height: 10px;
+  background: rgba(0,200,255,0.5);
+  border-radius: 50%;
+  animation: rise 10s infinite;
+}
+
+@keyframes rise {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-1000px); }
+}
+.chart-card {
+  margin-top: 30px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
